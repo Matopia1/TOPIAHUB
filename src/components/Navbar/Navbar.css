@@ -1,0 +1,235 @@
+/* ==========================
+   GLOBAL
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.header{
+    position:fixed;
+    top:20px;
+    left:50%;
+    transform:translateX(-50%);
+    width:92%;
+    max-width:1350px;
+    z-index:999;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(25px);
+    -webkit-backdrop-filter:blur(25px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:20px;
+
+    box-shadow:
+        0 8px 35px rgba(0,0,0,.25),
+        inset 0 1px 1px rgba(255,255,255,.15);
+
+    transition:.4s;
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+
+.navbar{
+    height:80px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 40px;
+}
+
+/* ==========================
+   LOGO
+========================== */
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    cursor:pointer;
+}
+
+.logo-icon{
+    font-size:34px;
+    color:#38bdf8;
+}
+
+.logo span{
+    font-size:30px;
+    font-weight:700;
+    color:white;
+    letter-spacing:.5px;
+}
+
+.hub{
+    color:#38bdf8;
+}
+
+/* ==========================
+   LINKS
+========================== */
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    list-style:none;
+    gap:40px;
+}
+
+.nav-links li{
+    position:relative;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    transition:.35s;
+}
+
+.nav-links a:hover{
+    color:#7dd3fc;
+}
+
+/* Animated underline */
+
+.nav-links li::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+    bottom:-8px;
+
+    width:0;
+
+    height:2px;
+
+    background:#38bdf8;
+
+    transition:.35s;
+
+}
+
+.nav-links li:hover::after{
+
+    width:100%;
+
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+
+.buttons{
+    display:flex;
+    gap:15px;
+}
+
+.login-btn{
+
+    background:transparent;
+
+    color:white;
+
+    border:1px solid rgba(255,255,255,.25);
+
+    padding:12px 26px;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    transition:.35s;
+}
+
+.login-btn:hover{
+
+    background:rgba(255,255,255,.12);
+
+    transform:translateY(-3px);
+
+}
+
+.signup-btn{
+
+    border:none;
+
+    padding:12px 30px;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-weight:600;
+
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+
+    transition:.35s;
+
+    box-shadow:
+        0 10px 25px rgba(37,99,235,.45);
+
+}
+
+.signup-btn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+        0 15px 35px rgba(37,99,235,.65);
+
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:1000px){
+
+.nav-links{
+
+    display:none;
+
+}
+
+.navbar{
+
+    padding:0 25px;
+
+}
+
+.logo span{
+
+    font-size:24px;
+
+}
+
+}
+
+@media(max-width:650px){
+
+.buttons{
+
+    display:none;
+
+}
+
+.logo span{
+
+    font-size:22px;
+
+}
+
+}
