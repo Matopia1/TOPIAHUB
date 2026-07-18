@@ -21,7 +21,7 @@ function Navbar() {
                 <ul className="nav-links">
 
                     <li>
-                        <Link to="/">Home</Link>
+                        <Link to="/home">Home</Link>
                     </li>
 
                     <li>
@@ -38,17 +38,17 @@ function Navbar() {
 
                 </ul>
 
-                <div className="buttons">
+               <div className="buttons">
 
-                    <button className="login-btn">
-                        Login
-                    </button>
+    <Link to="/login" className="login-btn">
+        Login
+    </Link>
 
-                    <button className="signup-btn">
-                        Get Started
-                    </button>
+    <Link to="/signup" className="signup-btn">
+        Sign Up
+    </Link>
 
-                </div>
+</div>
 
             </nav>
 

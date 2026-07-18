@@ -1,0 +1,47 @@
+/* TopiaHub Premium Login.css */
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0f172a}
+.login-page{min-height:100vh;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative;
+background:linear-gradient(-45deg,#0f172a,#1e3a8a,#2563eb,#7c3aed);background-size:400% 400%;animation:bg 15s ease infinite;padding:40px}
+@keyframes bg{0%{background-position:0 50%}50%{background-position:100% 50%}100%{background-position:0 50%}}
+.bg{position:absolute;border-radius:50%;filter:blur(110px);opacity:.3;animation:float 10s ease-in-out infinite}
+.one{width:320px;height:320px;background:#38bdf8;left:-120px;top:-120px}
+.two{width:420px;height:420px;background:#7c3aed;right:-120px;bottom:-120px}
+.three{width:240px;height:240px;background:#2563eb;left:45%;top:20%}
+@keyframes float{50%{transform:translateY(-35px) translateX(25px)}}
+.login-wrapper{width:100%;max-width:1250px;display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;position:relative;z-index:2}
+.left-panel{color:#fff}
+.brand{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.brand h1{font-size:42px}.brand span{color:#7dd3fc}.brand-icon{font-size:42px}
+.badge{display:inline-block;padding:10px 18px;border-radius:30px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15)}
+.left-panel h2{font-size:58px;margin:24px 0}
+.left-panel p{line-height:1.8;color:#e5e7eb;max-width:560px}
+.dashboard-preview{margin-top:35px;background:rgba(255,255,255,.08);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.15);border-radius:24px;padding:24px;box-shadow:0 15px 40px rgba(0,0,0,.25)}
+.preview-top{display:flex;gap:8px;margin-bottom:20px}.dot{width:12px;height:12px;border-radius:50%}.red{background:#ef4444}.yellow{background:#facc15}.green{background:#22c55e}
+.preview-card{background:rgba(255,255,255,.08);padding:20px;border-radius:18px;color:#fff}
+.preview-card h1{font-size:46px}
+.mini-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px;margin-top:20px}
+.mini-card{background:rgba(255,255,255,.06);padding:18px;border-radius:16px;text-align:center;color:#fff}
+.mini-card strong{display:block;font-size:24px;margin-bottom:6px}
+.login-card{background:rgba(255,255,255,.1);backdrop-filter:blur(24px);border:1px solid rgba(255,255,255,.18);border-radius:30px;padding:42px;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.login-card h2{color:#fff;font-size:38px}.login-card>p{color:#d1d5db;margin:10px 0 28px}
+.input-group{display:flex;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:16px;margin-bottom:20px;transition:.3s}
+.input-group:focus-within{border-color:#38bdf8;box-shadow:0 0 0 4px rgba(56,189,248,.15)}
+.input-icon{color:#fff}
+.input-group input{flex:1;background:none;border:none;outline:none;color:#fff;margin-left:14px;font-size:16px}
+.input-group input::placeholder{color:#d1d5db}
+.eye{background:none;border:none;color:#fff;cursor:pointer}
+.row{display:flex;justify-content:space-between;align-items:center;color:#fff;font-size:14px;margin:10px 0 24px}
+.row a{color:#7dd3fc;text-decoration:none}
+.login-button,.google-button{width:100%;padding:16px;border:none;border-radius:16px;font-size:16px;font-weight:bold;cursor:pointer;transition:.3s}
+.login-button{background:linear-gradient(135deg,#2563eb,#7c3aed);color:#fff}
+.login-button:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(37,99,235,.35)}
+.divider{display:flex;align-items:center;justify-content:center;color:#fff;margin:24px 0}
+.divider:before,.divider:after{content:"";height:1px;flex:1;background:rgba(255,255,255,.2)}
+.divider span{padding:0 14px}
+.google-button{display:flex;gap:10px;align-items:center;justify-content:center;background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.15)}
+.google-button:hover{background:rgba(255,255,255,.14)}
+.signup{text-align:center;color:#fff;margin-top:22px}
+.signup a{margin-left:8px;color:#7dd3fc;text-decoration:none}
+@media(max-width:980px){.login-wrapper{grid-template-columns:1fr}.left-panel{text-align:center}.left-panel p{margin:auto}.brand{justify-content:center}}
+@media(max-width:600px){.login-page{padding:20px}.login-card{padding:26px}.left-panel h2{font-size:40px}.mini-grid{grid-template-columns:1fr}.row{flex-direction:column;gap:12px;align-items:flex-start}}
